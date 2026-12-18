@@ -1,0 +1,338 @@
+<!-- ===== CPL student stories (rotating). Paste this whole block into a WordPress "Custom HTML" block. =====
+     The stories come from COBI's My CPL Stories (published stories only). Add, edit, hide or reorder them there.
+     Story 1 below is what shows if scripts are blocked. See the README for instructions. -->
+<div class="cpl-stories" data-cpl-stories>
+<div class="cpl-stories__sizer" aria-hidden="true">mmmmmmmm mmmmmmmm mmmmmmmm mmmmmmmm mmmmmmmm mmmmmmmm mmmmmmmm mmmmmmmm</div>
+<section class="cpl-stories__box" aria-roledescription="carousel" aria-label="CPL student stories">
+<div class="cpl-stories__grid">
+<figure class="cpl-stories__photo">
+<img class="cpl-stories__img" src="https://cpl-initiative.github.io/cpl-project-tracker/library/my-cpl-story/photos/valencia.jpg" alt="Photo of Valencia P." decoding="async">
+<span class="cpl-stories__initials" aria-hidden="true"></span>
+</figure>
+<div class="cpl-stories__slides">
+<div class="cpl-stories__slide is-active" role="group" aria-roledescription="slide" aria-label="Story 1">
+<p class="cpl-stories__eyebrow">My CPL Story</p>
+<h2 class="cpl-stories__name">Valencia P.</h2>
+<p class="cpl-stories__college">Chaffey College</p>
+<p class="cpl-stories__path">Juvenile corrections professional → Criminal Justice student</p>
+<p class="cpl-stories__units"><span class="cpl-stories__units-num">12</span> <span class="cpl-stories__units-label">college units through CPL, for 4 Criminal Justice courses</span></p>
+<p class="cpl-stories__headline">“It’s never too late to become who you want to be.”</p>
+<p class="cpl-stories__story">Valencia is Chaffey College’s first female student to earn CPL through industry credentials. She became a mother young and was supposed to finish high school in 2003. It took seven tries at the GED math test; she passed in 2023. Along the way she built a career in juvenile corrections. A ChatGPT search led her to Chaffey, where the CPL counselor lead turned her industry credentials into credit for four Criminal Justice courses, a process she called remarkably easy. Now she plans to transfer to Cal State San Bernardino.</p>
+</div>
+</div>
+<div class="cpl-stories__controls">
+<button type="button" class="cpl-stories__btn" data-cpl-prev aria-label="Previous story"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button type="button" class="cpl-stories__btn cpl-stories__btn--play" data-cpl-play aria-label="Pause story rotation"><svg class="cpl-stories__icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg><svg class="cpl-stories__icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span data-cpl-play-text>Pause</span></button>
+<button type="button" class="cpl-stories__btn" data-cpl-next aria-label="Next story"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<p class="cpl-stories__count" data-cpl-count></p>
+</div>
+</div>
+<p class="cpl-stories__live" aria-live="polite" aria-atomic="true"></p>
+</section>
+</div>
+<style>
+.cpl-stories[data-cpl-stories]{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:0;padding:0;border:0;background:none;font:400 16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#17243B;text-align:left;letter-spacing:normal;text-transform:none;word-break:normal;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.cpl-stories[data-cpl-stories] *,.cpl-stories[data-cpl-stories] *::before,.cpl-stories[data-cpl-stories] *::after{box-sizing:border-box}
+.cpl-stories[data-cpl-stories] .cpl-stories__sizer{display:block;height:0;margin:0;padding:0;overflow:hidden;visibility:hidden;font-size:16px;line-height:0}
+.cpl-stories[data-cpl-stories] .cpl-stories__box{container-type:inline-size;container-name:cplstories;position:relative;display:flex;flex-direction:column;width:100%;min-height:450px;margin:0;padding:0;border:1px solid #D9E4EF;border-radius:16px;overflow:hidden;background:#F5FAFF;background:linear-gradient(160deg,#FFFFFF 0%,#F5FAFF 45%,#EAF4FB 100%);box-shadow:0 10px 30px rgba(8,43,97,.10)}
+.cpl-stories[data-cpl-stories] .cpl-stories__grid{flex:1 1 auto;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"photo" "text" "ctrl";grid-template-rows:auto 1fr auto;margin:0;padding:0}
+.cpl-stories[data-cpl-stories] .cpl-stories__photo{grid-area:photo;position:relative;display:block;width:100%;height:auto;aspect-ratio:4/3;max-height:340px;margin:0;padding:0;border:0;overflow:hidden;background:#DCEBFA;background:linear-gradient(150deg,#0D5BC6 0%,#082B61 100%)}
+.cpl-stories[data-cpl-stories] .cpl-stories__img{position:absolute;top:0;left:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;object-fit:cover;object-position:50% 25%;background:#DCEBFA}
+.cpl-stories[data-cpl-stories] .cpl-stories__initials{display:none;position:absolute;top:0;right:0;bottom:0;left:0;align-items:center;justify-content:center;margin:0;padding:0;font:700 64px/1 Georgia,"Times New Roman",serif;color:#FFFFFF;letter-spacing:.02em}
+.cpl-stories[data-cpl-stories] .cpl-stories__photo.is-missing .cpl-stories__img{display:none}
+.cpl-stories[data-cpl-stories] .cpl-stories__photo.is-missing .cpl-stories__initials{display:flex}
+.cpl-stories[data-cpl-stories] .cpl-stories__slides{grid-area:text;display:grid;min-width:0;margin:0;padding:22px 20px 14px}
+.cpl-stories[data-cpl-stories] .cpl-stories__slide{grid-area:1/1;display:flex;flex-direction:column;align-items:flex-start;gap:10px;align-self:start;min-width:0;margin:0;padding:0;visibility:hidden;opacity:0;transition:opacity .35s ease,visibility 0s linear .35s}
+.cpl-stories[data-cpl-stories] .cpl-stories__slide.is-active{visibility:visible;opacity:1;transition:opacity .35s ease .15s,visibility 0s linear 0s}
+.cpl-stories[data-cpl-stories] .cpl-stories__slide > *{max-width:100%;margin:0;padding:0;border:0;background:none;box-shadow:none;text-shadow:none;text-transform:none;text-indent:0;text-align:left;letter-spacing:normal;word-spacing:normal;font-style:normal}
+.cpl-stories[data-cpl-stories] .cpl-stories__eyebrow{font:700 16px/1.3 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#355A80;letter-spacing:.08em;text-transform:uppercase}
+.cpl-stories[data-cpl-stories] .cpl-stories__name{font:700 30px/1.1 Georgia,"Times New Roman",serif;font-size:clamp(28px,20px + 3.2cqi,42px);color:#072C66;letter-spacing:-.01em}
+.cpl-stories[data-cpl-stories] .cpl-stories__college{margin-top:-4px;font:700 18px/1.35 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#002F6D}
+.cpl-stories[data-cpl-stories] .cpl-stories__path{font:600 16px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#355A80}
+.cpl-stories[data-cpl-stories] .cpl-stories__units{display:inline-flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px;margin:4px 0 2px;padding:8px 14px;border:1px solid #D9E4EF;border-left:4px solid #F4B300;border-radius:0 10px 10px 0;background:#FFFFFF}
+.cpl-stories[data-cpl-stories] .cpl-stories__units-num{margin:0;padding:0;font:700 32px/1.05 Georgia,"Times New Roman",serif;color:#082B61;font-variant-numeric:tabular-nums}
+.cpl-stories[data-cpl-stories] .cpl-stories__units-label{margin:0;padding:0;font:400 16px/1.35 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#4A5A70}
+.cpl-stories[data-cpl-stories] .cpl-stories__headline{font:700 22px/1.25 Georgia,"Times New Roman",serif;font-size:clamp(20px,16px + 1.6cqi,26px);color:#082B61}
+.cpl-stories[data-cpl-stories] .cpl-stories__story{font:400 17px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#17243B}
+.cpl-stories[data-cpl-stories] .cpl-stories__quote{position:static;quotes:none;border-left:3px solid #F4B300;padding:2px 0 2px 14px}
+.cpl-stories[data-cpl-stories] .cpl-stories__quote::before,.cpl-stories[data-cpl-stories] .cpl-stories__quote::after{content:none;display:none}
+.cpl-stories[data-cpl-stories] .cpl-stories__quote p{margin:0;padding:0;border:0;font:italic 400 17px/1.55 Georgia,"Times New Roman",serif;color:#082B61;text-align:left}
+.cpl-stories[data-cpl-stories] .cpl-stories__quote p::before{content:"\201C";display:inline;position:static;font:inherit;color:inherit}
+.cpl-stories[data-cpl-stories] .cpl-stories__quote p::after{content:"\201D";display:inline;position:static;font:inherit;color:inherit}
+.cpl-stories[data-cpl-stories] .cpl-stories__controls{grid-area:ctrl;display:none;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:6px 20px 20px}
+.cpl-stories[data-cpl-stories].is-ready .cpl-stories__controls{display:flex}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn{-webkit-appearance:none;appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:0 0 auto;width:auto;min-width:44px;height:44px;min-height:44px;margin:0;padding:0 11px;border:2px solid #082B61;border-radius:999px;background:#082B61;color:#FFFFFF;font:700 16px/1 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;text-shadow:none;box-shadow:none;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn--play{padding:0 18px 0 15px}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn:hover{background:#0D5BC6;border-color:#0D5BC6;color:#FFFFFF}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn:focus{outline:3px solid #0D5BC6;outline-offset:3px}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn:focus:not(:focus-visible){outline:none}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn:focus-visible{outline:3px solid #0D5BC6;outline-offset:3px}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn svg{display:block;flex:none;width:auto;height:auto;margin:0;fill:none}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn .cpl-stories__icon-play{display:none}
+.cpl-stories[data-cpl-stories].is-paused .cpl-stories__btn .cpl-stories__icon-play{display:block}
+.cpl-stories[data-cpl-stories].is-paused .cpl-stories__btn .cpl-stories__icon-pause{display:none}
+.cpl-stories[data-cpl-stories] .cpl-stories__count{margin:0 0 0 6px;padding:0;font:600 16px/1.3 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#4A5A70;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cpl-stories[data-cpl-stories] .cpl-stories__live{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@container cplstories (min-width:540px){
+.cpl-stories[data-cpl-stories] .cpl-stories__grid{grid-template-columns:minmax(0,40fr) minmax(0,60fr);grid-template-areas:"photo text" "photo ctrl";grid-template-rows:1fr auto;min-height:448px}
+.cpl-stories[data-cpl-stories] .cpl-stories__photo{aspect-ratio:auto;max-height:none;height:100%;min-height:100%}
+.cpl-stories[data-cpl-stories] .cpl-stories__img{bottom:auto;height:auto;aspect-ratio:4/5;-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+.cpl-stories[data-cpl-stories] .cpl-stories__slides{padding:30px 30px 14px 28px}
+.cpl-stories[data-cpl-stories] .cpl-stories__slide{align-self:center}
+.cpl-stories[data-cpl-stories] .cpl-stories__controls{padding:6px 30px 26px 28px}
+.cpl-stories[data-cpl-stories] .cpl-stories__initials{font-size:80px}
+}
+@container cplstories (min-width:760px){
+.cpl-stories[data-cpl-stories] .cpl-stories__slides{padding:40px 44px 16px 40px}
+.cpl-stories[data-cpl-stories] .cpl-stories__controls{padding:6px 44px 34px 40px}
+.cpl-stories[data-cpl-stories] .cpl-stories__story{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+.cpl-stories[data-cpl-stories] .cpl-stories__slide,.cpl-stories[data-cpl-stories] .cpl-stories__slide.is-active,.cpl-stories[data-cpl-stories] .cpl-stories__btn{transition:none}
+}
+@media (forced-colors:active){
+.cpl-stories[data-cpl-stories] .cpl-stories__btn{border-color:ButtonText}
+.cpl-stories[data-cpl-stories] .cpl-stories__btn:focus-visible{outline-color:Highlight}
+}
+</style>
+<script>
+(function () {
+  "use strict";
+  /* The stories come from COBI's My CPL Stories (the cpl_stories table): its published copy, which the Stories sync
+     refreshes every hour. Publish, edit, hide or reorder a story there, not here. */
+  var SOURCE = "https://raw.githubusercontent.com/CPL-Initiative/cpl-project-tracker/main/scripts/innovation_showcase/stories.json";
+  var PHOTOS = "https://cpl-initiative.github.io/cpl-project-tracker/library/my-cpl-story/photos/";
+  var SECONDS_PER_STORY = 7;
+  /* Backup: the published stories as of December 18, 2026, shown only if the live copy can't be loaded. */
+  var BACKUP = [
+    {"k": "valencia", "name": "Valencia", "fullName": "Valencia P.", "college": "Chaffey College", "path": "Juvenile corrections professional → Criminal Justice student", "units": "12", "unitsNote": "for 4 Criminal Justice courses", "head": "“It’s never too late to become who you want to be.”", "story": "Valencia is Chaffey College’s first female student to earn CPL through industry credentials. She became a mother young and was supposed to finish high school in 2003. It took seven tries at the GED math test; she passed in 2023. Along the way she built a career in juvenile corrections. A ChatGPT search led her to Chaffey, where the CPL counselor lead turned her industry credentials into credit for four Criminal Justice courses, a process she called remarkably easy. Now she plans to transfer to Cal State San Bernardino."},
+    {"k": "johnn", "name": "John", "fullName": "John N.", "college": "Moreno Valley College", "path": "Firefighter → Fire Technology A.S.", "units": "29", "head": "He never thought a degree was possible.", "story": "John has been a certified firefighter for more than 20 years and works at Camp Pendleton, but he never thought he could earn a college degree. Then his sister told him about CPL. His certifications earned 29 units, and a little more than a year later, in June 2025, he finished his A.S. in Fire Technology. He is now working on a bachelor’s in Public Safety Management."},
+    {"k": "brody", "name": "Brody", "fullName": "Brody", "college": "Chaffey College", "path": "Fire technology worker → Chaffey graduate", "unitsLabel": "Units: TBD", "head": "An associate degree in one year.", "story": "Brody works in fire technology in Huntington Beach. Chaffey gave him credit for his EMT certifications and field experience, so he finished his associate degree in just one year and transferred as a junior to Columbia Southern University.", "quote": "You don’t know until you try. It’s worth the conversation."},
+    {"k": "matthewm", "name": "Matthew", "fullName": "Matthew M.", "college": "San Bernardino Valley College", "path": "Navy Petty Officer 2nd Class → college student", "units": "12", "head": "A full semester, and his benefits, saved.", "story": "Matthew served four years on active duty as a Navy information systems technician and is still in the Reserve. SBVC faculty reviewed his JST and approved 12 units, three of them courses that count toward his CSU San Bernardino major. He expects to graduate and transfer by fall 2026."},
+    {"k": "rocio", "name": "Rocio", "fullName": "Rocio G.", "college": "West Los Angeles College", "path": "Registered dental assistant → college professor", "units": "16", "head": "From adult school to full-time faculty and a Master's degree.", "story": "Rocio started in adult school. Her California Registered Dental Assistant certification earned 16 units, so she finished her B.S. in Dental Hygiene a semester early and started earning sooner. She completed a master’s in education in 2025 and is now a full-time, tenure-track professor at West Los Angeles College."},
+    {"k": "christian", "name": "Christian", "fullName": "Christian", "college": "Chaffey College", "path": "High school student → Chaffey College student", "unitsLabel": "Units: TBD", "head": "No need to take those classes again.", "story": "Christian learned fire technology in high school at Baldy View ROP. At Chaffey, faculty reviewed what he knew and gave him an A in the eligible fire technology courses. He saved time and money, and he says it boosted his confidence and cut his stress.", "quote": "I was really happy and excited since I didn’t have to take those classes again."},
+    {"k": "luis", "name": "Luis", "fullName": "Luis C.", "college": "San Bernardino Valley College", "path": "Marine Corps sergeant → electronics student", "units": "26", "head": "A Marine sergeant’s training, turned into a head start.", "story": "Luis is a Marine Corps sergeant studying electronics. His Joint Service Transcript cleared six electronics courses, including DC and AC circuits, semiconductors and solid-state circuits, plus health, first aid and fitness. His goal is to transfer to Cal State."},
+    {"k": "john-s", "name": "John", "fullName": "John S.", "college": "San Bernardino Valley College", "path": "Wastewater Professional -> College Graduate", "units": "15", "head": "CPL helped him get a promotion", "quote": "Receiving CPL helped me achieve my degree faster. This will help me make more money over my career and attain the ability to be promoted sooner.", "frame": {"x": 50, "y": 90, "fit": true}},
+    {"k": "sierra", "name": "Sierra", "fullName": "Sierra", "college": "Cabrillo College", "path": "Marine Corps veteran → Kinesiology student", "units": "6", "head": "Basic training, on her transcript.", "story": "Sierra is a Marine Corps veteran. Her first aid and basic military training earned 6 units in personal health and first aid, which she is putting toward a kinesiology degree at Cabrillo."},
+    {"k": "koa", "name": "Koa", "fullName": "Koa M.", "college": "Cerritos College", "path": "Airman → Cerritos College → UC Riverside", "units": "6", "head": "Proof that CPL counts at the UCs.", "story": "Koa was an Airborne Cryptologic Language Analyst who specialized in Korean. His military language test scores, listed on his JST, earned 6 units of Korean at Cerritos College. That met his language requirement, saved him a year of repeat study, and helped him transfer to UC Riverside.", "pos": "50% 55%"},
+    {"k": "ismael", "name": "Ismael", "fullName": "Ismael M.", "college": "Riverside City College", "path": "Navy veteran → college student", "units": "14", "head": "Eight years in the Navy, counted.", "story": "Ismael served eight years in the U.S. Navy. When he enrolled at Riverside City College, his Joint Service Transcript was worth 14 units: 5 for basic military training and 9 in air conditioning, refrigeration and chiller maintenance.", "pos": "50% 55%"},
+    {"k": "randy", "name": "Randy", "fullName": "Randy M.", "college": "Bakersfield College", "path": "Police captain → Administration of Justice degree", "units": "21", "head": "27 years on the job, and promoted to Chief with CPL", "story": "Randy has spent 27 years in law enforcement and is a captain with the Shafter Police Department. His POST Police Academy earned him 21 units toward an Administration of Justice degree, the first POST CPL ever awarded at Bakersfield College. Next comes a B.S. in Criminal Justice at CSU Bakersfield, which will qualify him to apply for police chief."},
+    {"k": "nadine", "name": "Nadine", "fullName": "Nadine M.", "college": "San Diego Miramar College", "path": "Aviation maintenance worker → Aviation Maintenance A.S.", "units": "33.5", "head": "She walked away, then came back.", "story": "When Nadine learned her aviation training and certification would not earn credit, she stopped attending Miramar. Later, CPL was approved for her field. She returned, earned 33.5 units for her aviation maintenance training, and finished her A.S. in Airframe and Powerplant, saving a year."},
+    {"k": "santiagojr", "name": "Santiago Jr.", "fullName": "Santiago V., Jr.", "college": "Norco College", "path": "Marine Corps veteran → B.S. in Kinesiology", "units": "17", "head": "First in his family, with no debt.", "story": "Santiago is the first in his family to go to college. As a Marine he operated and repaired military vehicles, and Norco College gave him 17 units for that training. He is finishing a B.S. in Kinesiology at CSU Fullerton with no debt, and without wasting time, units or benefits."},
+    {"k": "corey", "name": "Corey", "fullName": "Corey A.", "college": "San Diego Miramar College", "path": "Firefighter → Fire Prevention A.S.", "unitsLabel": "Units: TBD", "head": "19 years of firefighting, and now received the credit he earned.", "story": "Corey had 19 years in the fire service, but he needed a degree to be promoted. He built a portfolio of his Explorer Program, Fire Academy and EMT experience, and Miramar awarded credit. That put him on track for an A.S. in Fire Prevention, with a bachelor’s degree next.", "quote": "CPL helped me get credit for the things I already learned, so I can focus on the things I need to learn in the classroom."},
+    {"k": "april", "name": "April", "fullName": "April P.", "college": "Barstow College", "path": "Childcare worker → Child Development Center manager", "units": "12", "head": "Her college’s first CPL student, and a promotion.", "story": "April was Barstow College’s first CPL recipient. Her child development training and work experience earned 12 units across four early childhood courses. With that credit on her transcript she applied for a management job at her center and was hired. She is now an assistant director.", "quote": "With all their help and persistence, I was able to make this promotion a reality."},
+    {"k": "jorge", "name": "Jorge", "fullName": "Jorge M.", "college": "Cabrillo College", "path": "Food service worker → Culinary Arts A.S.", "units": "2", "head": "A food safety certificate that counts.", "story": "Jorge is studying culinary arts and hospitality management at Cabrillo. His ServSafe Food Manager certification earned credit for Sanitation and Hygiene, and Cabrillo named him its Industry Certification Champion.", "quote": "I can continue my education without compromising the time I need to move my career forward."},
+    {"k": "matthewh", "name": "Matthew", "fullName": "Matthew H.", "college": "Norco College", "path": "Army sergeant → Norco College graduate", "units": "15", "head": "From Army sergeant to graduate.", "story": "Matthew served as an Army sergeant. His 15 units of credit for prior learning helped him graduate from Norco College in 2022.", "quote": "Credit for prior learning lowers barriers to higher education, reduces transition stress, and opens doors of opportunity."},
+    {"k": "brandon", "name": "Brandon", "fullName": "Brandon K.", "college": "Citrus College", "path": "Marine cryptologic linguist → Biological Sciences", "unitsLabel": "Units: TBD", "head": "One conversation with his advisor.", "story": "Brandon was a Marine Corps cryptologic linguist trained at the Defense Language Institute. He mentioned that to his community college advisor, and his military language training met his foreign language requirement for his UC Riverside transfer application.", "quote": "It saved me a lot of time and effort by knocking out my foreign language requirement.", "pos": "50% 100%"},
+    {"k": "marth", "name": "Marth", "fullName": "Marth A.", "college": "Cabrillo College", "path": "Healthcare worker → Community Health Worker certificate", "units": "8", "head": "“CPL changed my life in one day!”", "story": "Marth started in Cabrillo’s noncredit program, but money stood between her and credit classes. CPL moved her into credit courses without retaking classes, with 8 units in two health science courses. Through an apprenticeship program she got a job and started her Community Health Worker certificate.", "pos": "50% 55%"},
+    {"k": "santiagosr", "name": "Santiago Sr.", "fullName": "Santiago V., Sr.", "college": "Norco College", "path": "Marine Corps veteran and business owner → college student", "units": "17", "head": "Father followed son.", "story": "Santiago Sr. owns a successful lighting business and served in the same Marine Corps job as his son. When he learned that he also qualified for 17 units, he enrolled at Norco College. Now the family studies together in the evenings at the dinner table."},
+    {"k": "garet", "name": "Garet", "fullName": "Garet W.", "college": "Santa Rosa Junior College", "path": "Wastewater technician → Wastewater Treatment A.S.", "units": "15", "head": "One last look, near the end of his career.", "story": "Garet tried to restart his degree at several community colleges, but work and family always came first. Near the end of his wastewater career he looked one more time, and CPL turned his experience into 15 units toward an A.S. in Wastewater Treatment Operations.", "quote": "As I approached the sunset of my career, I looked one last time and realized that CPL was there to help me complete my degree."},
+    {"k": "haley", "name": "Haley", "fullName": "Haley M.", "college": "San Bernardino Valley College", "path": "Building inspector → Inspection Technology A.S.", "units": "15", "head": "Fifteen years after she first started.", "story": "Haley started college at Crafton Hills in 2009, then stepped away for years. She re-enrolled at SBVC in 2024, and a friend told her about CPL. Her International Code Council certification earned 15 units in five inspection courses toward her A.S. in Inspection Technology.", "pos": "50% 100%"},
+    {"k": "kevin", "name": "Kevin", "fullName": "Kevin B.", "college": "San Diego Miramar College", "path": "Sheriff’s Department → college graduate", "unitsLabel": "Credit for 3 courses", "head": "Two academies, finally counted.", "story": "After working with the San Diego County Sheriff’s Department, Kevin went back to community college with two police academies and years of work behind him. CPL for three courses helped him reach a B.S. in Public Safety Management.", "quote": "CPL gave me the boost for future promotions."},
+    {"k": "eric", "name": "Eric", "fullName": "Eric O.", "college": "Rio Hondo College", "path": "Auto technician → full-time faculty", "units": "27", "head": "From the shop floor to faculty.", "story": "Eric was a heavy equipment technician and shop foreman who started teaching part-time at Rio Hondo. His certifications and experience earned 27 units toward a B.S. in Automotive Technology, and he is now on the faculty at Rio Hondo."},
+    {"k": "connor", "name": "Connor", "fullName": "Connor B.", "college": "Cabrillo College", "path": "Navy Builder → college student", "units": "22", "unitsNote": "offered", "head": "Six years, two deployments, 22 units offered.", "story": "Connor served six years as a Navy Builder, with two deployments. Cabrillo offered him 22 units for his basic and construction training, enough to open a path to an A.S. in Construction Management, and that credit is now open to every student who qualifies. He plans to transfer to UC Santa Cruz for engineering."},
+    {"k": "david", "name": "David", "fullName": "David B.", "college": "San Bernardino Valley College", "path": "Army veteran → Automotive Technology A.S.", "units": "16", "head": "A semester of repeat study he didn’t have to do.", "story": "David spent eight years in the Army as a wheeled vehicle mechanic. At SBVC he uploaded his JST to MAP with a CPL counselor and earned 16 units, including brakes, suspension and leadership courses, toward an A.S. in Automotive Technology. He saved a semester and is transferring to a CSU.", "pos": "50% 70%"},
+    {"k": "julio", "name": "Julio", "fullName": "Julio A.", "college": "Cabrillo College", "path": "Construction worker → Construction degree", "units": "6", "head": "The last six units came from the job site.", "story": "Julio worked construction full-time and went to school part-time, and he was 6 elective units short. Faculty suggested a portfolio of his certificates and the skills his employer verified. It earned the 6 units, and he graduated as soon as he finished his last general education class in summer 2025."},
+    {"k": "joey", "name": "Joey", "fullName": "Joey M.", "college": "San Bernardino Valley College", "path": "First Sergeant, active reservist → A.A., B.A. and M.S.", "units": "30", "head": "Four tours delayed his education. CPL got it moving.", "story": "Joey deployed in 2003 for Operation Enduring Freedom and served three more tours, which kept pushing his education back. Working full-time in law enforcement, he struggled to fit in classes. Then he learned about MAP and CPL, which gave him 30 units. He earned his A.A. in 2021 as an active reservist, then transferred to CSU San Bernardino for his bachelor’s and master’s degrees."},
+    {"k": "darrell", "name": "Darrell", "fullName": "Darrell P.", "college": "Norco College", "path": "Army veteran → Digital Electronics A.S.", "units": "26", "head": "Six months of his life, given back.", "story": "Darrell operated tactical satellite and microwave systems in the Army. In spring 2020, Norco College awarded him 26 degree-applicable units toward an A.S. in Digital Electronics. That gave him back six months and saved him thousands in fees, books and living costs."},
+    {"k": "josias", "name": "Josias", "fullName": "Josias H.", "college": "Cabrillo College", "path": "Biodynamic farmer → Horticulture student", "units": "9", "head": "Farm know-how, put on a transcript.", "story": "Josias came to Cabrillo with serious skills in biodynamic farming and permaculture. He documented that work, and Cabrillo faculty matched it to courses in soil science, permaculture design and work experience."},
+    {"k": "mauricio", "name": "Mauricio", "fullName": "Mauricio C.", "college": "Norco College", "path": "Marine Corps corporal → engineering student", "units": "30", "head": "A year and a half saved.", "story": "Mauricio served four years as a Marine corporal, with two deployments, and wanted to keep building on his military specialty as an engineer. Through MAP, Norco College awarded him 30 units, saving him a year and a half on the way to his engineering degree."},
+    {"k": "perry", "name": "Perry", "fullName": "Perry", "college": "Cabrillo College", "path": "Radiology training center → Radiologic Technology", "units": "8", "unitsNote": "for 4 courses", "head": "Ordinary transfer credit wasn’t an option.", "story": "Perry trained at a radiology center that was not regionally accredited, so his courses could not transfer the usual way. Through CPL, including an oral exam with Cabrillo faculty, he earned credit for four radiologic technology courses and advanced placement in Cabrillo’s Radiologic Technology program."},
+    {"k": "johnr", "name": "John", "fullName": "John R.", "college": "Norco College", "path": "Marine avionics technician → Construction Technology A.S.", "unitsLabel": "Units: TBD", "head": "Graduating a semester early.", "story": "John was a Marine Corps avionics technician who moved into construction. CPL eased his move from the military into college, and in 2024 he was able to apply for graduation with his A.S. in Construction Technology a semester earlier than expected."},
+    {"k": "jason", "name": "Jason", "fullName": "Jason E.", "college": "San Diego Miramar College", "path": "Firefighter → Fire Protection Technology instructor", "units": "26", "head": "Now he teaches the program.", "story": "Jason’s Firefighter I certification earned 26 units at Miramar College. Today he teaches there as an adjunct instructor in the Fire Protection Technology program."},
+    {"k": "juan", "name": "Juan", "fullName": "Juan D.", "college": "Cabrillo College", "path": "Marine Corps veteran → Kinesiology A.A.", "units": "6", "head": "Three tours in Iraq, then a degree.", "story": "Juan served three tours in Iraq as a Marine. His Joint Service Transcript earned 6 units at Cabrillo. He graduated with an associate degree in kinesiology and met the job standards in a competitive field."},
+    {"k": "harold", "name": "Harold", "fullName": "Harold S.", "college": "Norco College", "path": "Law enforcement officer → Administration of Justice A.S.", "units": "24", "unitsNote": "(plus 6 CSU transferable)", "head": "He never thought his years of service would count.", "story": "Harold has 26 years in law enforcement. His POST Basic Academy certification earned 24 units toward an A.S. in Administration of Justice, plus 6 more units that transfer to the CSU."},
+    {"k": "doron", "name": "Doron", "fullName": "Doron", "college": "Cabrillo College", "path": "Engineer → associate faculty", "units": "24", "head": "Eight courses he already knew.", "story": "Doron is an engineer. His industry credential, plus Credit by Exam that confirmed his on-the-job training, earned 24 units across eight engineering technology courses. He now teaches at Cabrillo as associate faculty."}
+  ];
+  /* ---------- No changes needed below this line ---------- */
+  function q(root, sel) { return root.querySelector(sel); }
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = "cpl-stories__" + cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function clean(v) { return v == null ? "" : String(v).replace(/\s+/g, " ").trim(); }
+  function initials(name) {
+    var w = clean(name).replace(/[^A-Za-z\u00C0-\u024F ]+/g, " ").split(" ").filter(function (x) { return x && !/^(jr|sr|ii|iii)$/i.test(x); });
+    return ((w[0] || "").charAt(0) + (w.length > 1 ? w[1].charAt(0) : "")).toUpperCase();
+  }
+  /* One published story, as COBI's copy holds it, turned into what the box shows. */
+  function fromCobi(s) {
+    if (!s || typeof s !== "object") return null;
+    var name = clean(s.fullName) || clean(s.name), key = clean(s.k);
+    if (!name || !/^[a-z0-9][a-z0-9-]{0,59}$/.test(key)) return null;
+    var units = /^[0-9]{1,3}(\.[0-9]{1,2})?$/.test(clean(s.units)) ? clean(s.units) : "", note = clean(s.unitsNote), label = "";
+    if (units) label = note === "offered" ? "college units offered through CPL" : note ? "college units through CPL, " + note.replace(/^\(|\)$/g, "") : "college units earned through CPL";
+    else if (clean(s.unitsLabel) && !/TBD/i.test(s.unitsLabel)) label = clean(s.unitsLabel);
+    var f = s.frame && typeof s.frame === "object" ? s.frame : null, pos = "";
+    if (f && isFinite(f.x) && isFinite(f.y)) pos = Math.max(0, Math.min(100, +f.x)) + "% " + Math.max(0, Math.min(100, +f.y)) + "%";
+    else if (/^\d{1,3}% \d{1,3}%$/.test(clean(s.pos))) pos = clean(s.pos);
+    return { name: name, college: clean(s.college), path: clean(s.path).replace(/\s*->\s*/g, " \u2192 "), units: units, unitsLabel: label,
+      headline: clean(s.head), story: clean(s.story), quote: clean(s.quote).replace(/^[\u201C"]+|[\u201D"]+$/g, ""),
+      photo: PHOTOS + key + ".jpg", photoAlt: "Photo of " + name, photoPosition: pos, photoFit: !!(f && f.fit) };
+  }
+  function toList(arr) { return (Array.isArray(arr) ? arr : []).map(fromCobi).filter(Boolean); }
+  var liveCopy = null;
+  function loadLive(cb) {
+    if (!window.fetch || !window.Promise) return;
+    if (!liveCopy) liveCopy = fetch(SOURCE, { credentials: "omit" }).then(function (r) { return r.ok ? r.json() : null; }).then(toList, function () { return []; });
+    liveCopy.then(function (list) { if (list && list.length) cb(list); }, function () {});
+  }
+  function buildSlide(s, eyebrow) {
+    var slide = el("div", "slide");
+    slide.setAttribute("role", "group");
+    slide.setAttribute("aria-roledescription", "slide");
+    if (eyebrow) slide.appendChild(el("p", "eyebrow", eyebrow));
+    slide.appendChild(el("h2", "name", s.name));
+    if (s.college) slide.appendChild(el("p", "college", s.college));
+    if (s.path) slide.appendChild(el("p", "path", s.path));
+    if (s.units || s.unitsLabel) {
+      var u = el("p", "units");
+      if (s.units) u.appendChild(el("span", "units-num", s.units));
+      if (s.unitsLabel) u.appendChild(el("span", "units-label", s.unitsLabel));
+      slide.appendChild(u);
+    }
+    if (s.headline) slide.appendChild(el("p", "headline", s.headline));
+    if (s.story) slide.appendChild(el("p", "story", s.story));
+    if (s.quote) {
+      var bq = el("blockquote", "quote");
+      bq.appendChild(el("p", null, s.quote));
+      slide.appendChild(bq);
+    }
+    return slide;
+  }
+  function init(root) {
+    root.setAttribute("data-cpl-ready", "");
+    var nth = document.querySelectorAll(".cpl-stories[data-cpl-ready]").length;
+    var box = q(root, ".cpl-stories__box"), wrap = q(root, ".cpl-stories__slides"), fig = q(root, ".cpl-stories__photo"),
+        img = q(root, ".cpl-stories__img"), ini = q(root, ".cpl-stories__initials"), live = q(root, ".cpl-stories__live"),
+        prevB = q(root, "[data-cpl-prev]"), nextB = q(root, "[data-cpl-next]"), playB = q(root, "[data-cpl-play]"),
+        playT = q(root, "[data-cpl-play-text]"), count = q(root, "[data-cpl-count]"), ctrls = q(root, ".cpl-stories__controls"),
+        firstEl = q(wrap, ".cpl-stories__slide");
+    if (!box || !wrap || !firstEl || !img) return;
+    if (nth > 1) box.setAttribute("aria-label", box.getAttribute("aria-label") + " " + nth);
+    var eyebrowEl = q(firstEl, ".cpl-stories__eyebrow"), eyebrow = eyebrowEl ? clean(eyebrowEl.textContent) : "";
+    var list = [], n = 0, index = 0, token = 0, acted = false;
+    /* ---- the slides ---- */
+    function setList(stories) {
+      [].slice.call(wrap.querySelectorAll(".cpl-stories__slide")).forEach(function (e) { wrap.removeChild(e); });
+      list = stories;
+      n = list.length;
+      list.forEach(function (s, i) {
+        s.el = buildSlide(s, eyebrow);
+        s.el.setAttribute("aria-label", (i + 1) + " of " + n);
+        wrap.appendChild(s.el);
+      });
+      ctrls.style.display = n < 2 ? "none" : "";
+    }
+    /* ---- the photo ---- */
+    function missing(s) { fig.classList.add("is-missing"); ini.textContent = initials(s.name); }
+    function setPhoto(s) {
+      var my = ++token;
+      if (!s.photo) { missing(s); return; }
+      var pre = new Image();
+      pre.onload = function () {
+        if (my !== token) return;
+        if (img.getAttribute("src") !== s.photo) img.setAttribute("src", s.photo);
+        img.setAttribute("alt", s.photoAlt);
+        img.style.objectPosition = s.photoPosition || "";
+        img.style.objectFit = s.photoFit ? "contain" : "";
+        fig.classList.remove("is-missing");
+      };
+      pre.onerror = function () { if (my === token) missing(s); };
+      pre.src = s.photo;
+    }
+    function preload(s) { if (s && s.photo) { var p = new Image(); p.src = s.photo; } }
+    img.addEventListener("error", function () { if (list[index] && img.getAttribute("src") === list[index].photo) missing(list[index]); });
+    /* ---- showing a story ---- */
+    function show(i, announce) {
+      index = (i + n) % n;
+      list.forEach(function (s, k) {
+        var on = k === index;
+        s.el.classList.toggle("is-active", on);
+        if (on) s.el.removeAttribute("aria-hidden"); else s.el.setAttribute("aria-hidden", "true");
+      });
+      setPhoto(list[index]);
+      preload(list[(index + 1) % n]);
+      if (count) count.textContent = (index + 1) + " of " + n;
+      if (announce && live) {
+        live.textContent = "";
+        var msg = "Story " + (index + 1) + " of " + n + ": " + list[index].name + (list[index].college ? ", " + list[index].college : "");
+        setTimeout(function () { live.textContent = msg; }, 50);
+      }
+    }
+    /* ---- rotation ---- */
+    var rm = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+    var userPaused = !!(rm && rm.matches), hover = false, focus = false, timer = null;
+    function shouldRun() { return n > 1 && !userPaused && !hover && !focus && !document.hidden; }
+    function sync() {
+      if (shouldRun()) { if (!timer) timer = setTimeout(function () { timer = null; show(index + 1, false); sync(); }, SECONDS_PER_STORY * 1000); }
+      else if (timer) { clearTimeout(timer); timer = null; }
+    }
+    function restart() { if (timer) { clearTimeout(timer); timer = null; } sync(); }
+    function syncButton() {
+      root.classList.toggle("is-paused", userPaused);
+      if (playT) playT.textContent = userPaused ? "Play" : "Pause";
+      playB.setAttribute("aria-label", userPaused ? "Play story rotation" : "Pause story rotation");
+    }
+    function step(d) { acted = true; show(index + d, true); restart(); }
+    prevB.addEventListener("click", function () { step(-1); });
+    nextB.addEventListener("click", function () { step(1); });
+    playB.addEventListener("click", function () {
+      acted = true;
+      userPaused = !userPaused;
+      if (!userPaused) { hover = false; focus = false; }
+      syncButton(); restart();
+    });
+    box.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hover = true; sync(); } });
+    box.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") { hover = false; sync(); } });
+    box.addEventListener("focusin", function (e) {
+      var kb = true;
+      try { kb = e.target.matches(":focus-visible"); } catch (err) { kb = true; }
+      if (kb) { focus = true; sync(); }
+    });
+    box.addEventListener("focusout", function (e) { if (!e.relatedTarget || !box.contains(e.relatedTarget)) { focus = false; sync(); } });
+    document.addEventListener("visibilitychange", sync);
+    if (rm) {
+      var onRm = function () { if (rm.matches) { userPaused = true; syncButton(); restart(); } };
+      if (rm.addEventListener) rm.addEventListener("change", onRm); else if (rm.addListener) rm.addListener(onRm);
+    }
+    /* ---- swipe left / right on phones ---- */
+    var sx = null, sy = 0, grid = q(root, ".cpl-stories__grid");
+    grid.addEventListener("touchstart", function (e) { if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } else sx = null; }, { passive: true });
+    grid.addEventListener("touchend", function (e) {
+      if (sx === null || !e.changedTouches.length) return;
+      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+      sx = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5 && !(e.target.closest && e.target.closest("button"))) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    /* ---- start: the backup copy now, COBI's live copy as soon as it arrives ---- */
+    var backup = toList(BACKUP);
+    if (!backup.length) return;
+    setList(backup);
+    root.classList.add("is-ready");
+    syncButton();
+    show(0, false);
+    sync();
+    loadLive(function (fresh) {
+      if (acted) return;
+      var at = Math.min(index, fresh.length - 1);
+      setList(fresh);
+      show(at, false);
+      restart();
+    });
+  }
+  function start() {
+    var roots = [].slice.call(document.querySelectorAll(".cpl-stories[data-cpl-stories]:not([data-cpl-ready])"));
+    var me = document.currentScript;
+    if (me && roots.length > 1) {
+      var before = roots.filter(function (r) { return r.compareDocumentPosition(me) & 4; });
+      if (before.length) roots = [before[before.length - 1]];
+    }
+    roots.forEach(function (r) { try { init(r); } catch (err) { if (window.console) console.warn("CPL stories:", err); } });
+  }
+  start();
+})();
+</script>
+<!-- ===== end CPL student stories ===== -->
